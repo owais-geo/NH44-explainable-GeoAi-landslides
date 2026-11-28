@@ -1,6 +1,6 @@
 # Explainable, Leakage-Free GeoAI for Landslide Susceptibility Along NH-44 (Chenab Basin, J&K)
 
-**[Explore the Live Interactive Susceptibility Map →](https://owais-geo.github.io/nh44-explainable-geoai-landslides/)**
+**[Explore the Live Interactive Susceptibility Map →](https://owais-geo.github.io/Nh44-explainable-GeoAi-landslides/)**
 
 An end-to-end, reproducible Geospatial Data Science workflow mapping calibrated landslide susceptibility across a **5,245.9 km²** (25 km buffer) corridor along the **Udhampur–Ramban–Banihal** section of National Highway 44 (NH-44) in Jammu & Kashmir. Rather than relying on default random train/test splits, this project explicitly audits **spatial data leakage**, **spatial autocorrelation in residuals**, **probability calibration**, **survey accessibility bias**, and **model explainability (SHAP)**.
 
