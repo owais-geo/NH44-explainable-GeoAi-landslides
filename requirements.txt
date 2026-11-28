@@ -1,0 +1,17 @@
+numpy
+pandas
+scipy
+geopandas
+pyarrow
+shapely
+pyproj
+rasterio
+statsmodels
+scikit-learn
+xgboost
+lightgbm
+libpysal
+esda
+shap
+matplotlib
+folium
